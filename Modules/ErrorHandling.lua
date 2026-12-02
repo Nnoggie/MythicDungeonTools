@@ -47,10 +47,9 @@ local function getDiagnostics(omitRoute)
     [3] = "Europe",
     [4] = "Taiwan",
     [5] = "China",
-    [72] = "PTR",
-    [90] = "BETA",
   }
-  local region = regions[regionId] or "UNKNOWN"
+  -- PTR, XPTR and Beta region IDs vary, so a test client is not labelled by region.
+  local region = IsPublicTestClient() and "Test client" or regions[regionId] or "UNKNOWN"
   local combatState = InCombatLockdown() and "In combat" or "Out of combat"
   local mapID = C_Map.GetBestMapForUnit("player");
   local mapInfo = mapID and C_Map.GetMapInfo(mapID)

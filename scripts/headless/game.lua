@@ -296,6 +296,7 @@ return function(W)
   function G.GetCurrentRegionName() return "EU" end
   function G.IsTestBuild() return false end
   function G.IsPublicBuild() return true end
+  function G.IsPublicTestClient() return false end
   G.WOW_PROJECT_ID, G.WOW_PROJECT_MAINLINE, G.WOW_PROJECT_CLASSIC = 1, 1, 2
   G.LE_EXPANSION_LEVEL_CURRENT = 11
   function G.InCombatLockdown() return W.inCombat == true end
