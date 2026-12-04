@@ -21,6 +21,8 @@ MDT.dungeonSelectionToIndex = {}
 
 do
   if MDT:IsRetail() then
+    tinsert(MDT.seasonList, L["Midnight Season 3"])
+    tinsert(MDT.dungeonSelectionToIndex, { 170, 153, 154, 22, 41, 33, 171, 51 })
     tinsert(MDT.seasonList, L["Midnight Season 2"])
     tinsert(MDT.dungeonSelectionToIndex, { 160, 161, 162, 163, 164, 42, 20, 17 })
     tinsert(MDT.seasonList, L["Midnight Season 1"])
@@ -107,6 +109,8 @@ MDT.knownDungeons = {
   [162] = "The Blinding Vale",
   [163] = "Voidscar Arena",
   [164] = "Altar of Fangs",
+  [170] = "Thraegar's Stand",
+  [171] = "The Stonecore",
 }
 
 local seasonList = MDT.seasonList

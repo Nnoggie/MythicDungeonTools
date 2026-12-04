@@ -239,6 +239,25 @@ local function presetCount()
   return count
 end
 
+step("a dungeon without a map yet shows an empty map, and the next dungeon's map shows again", function()
+  MDT:UpdateToDungeon(170) -- Thraegar's Stand
+  W.settle(asyncIdle, 30)
+  expect(db.currentDungeonIdx == 170, "Thraegar's Stand did not open")
+  expect(not main.largeMapPanelTile11:IsShown(), "map tiles shown for a dungeon without a map")
+  MDT:UpdateToDungeon(51) -- Uldaman: Legacy of Tyr
+  W.settle(asyncIdle, 30)
+  expect(main.largeMapPanelTile11:IsShown(), "map tiles stayed hidden")
+  expect(tostring(main.largeMapPanelTile11:GetTexture()):find("Midnight\\Textures\\Uldaman\\1_1.png", 1, true), "Uldaman tile shows "..tostring(main.largeMapPanelTile11:GetTexture()))
+end)
+
+-- A new season's dungeons start without maps or enemies, so the steps below run on Murder Row and its season.
+step("open Murder Row, a dungeon with a map and enemies", function()
+  MDT:SetDungeonList(nil, 160)
+  MDT:UpdateToDungeon(160)
+  W.settle(asyncIdle, 30)
+  expect(db.currentDungeonIdx == 160 and _G.MDTDungeonButton1.dungeonIdx == 160, "Murder Row did not open")
+end)
+
 step("switch dungeon via dungeon button", function()
   local before = db.currentDungeonIdx
   local button = _G.MDTDungeonButton2
