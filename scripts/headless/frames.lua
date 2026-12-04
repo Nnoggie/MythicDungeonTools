@@ -315,11 +315,15 @@ return function(W)
     fireScript(self, "OnTextChanged", false)
   end
   function EditBox:GetText() return S[self].text or "" end
+  -- Stands in for typing, so a read-only box ignores it as it ignores keystrokes.
   function EditBox:Insert(text)
     local state = S[self]
+    if state.readOnly then return end
     state.text = (state.text or "")..tostring(text)
     fireScript(self, "OnTextChanged", true)
   end
+  function EditBox:SetReadOnly(value) S[self].readOnly = value == true end
+  function EditBox:IsReadOnly() return S[self].readOnly == true end
   function EditBox:GetNumber() return tonumber(S[self].text or "") or 0 end
   function EditBox:SetNumber(value) self:SetText(tostring(value)) end
   function EditBox:GetNumLetters() return #(S[self].text or "") end

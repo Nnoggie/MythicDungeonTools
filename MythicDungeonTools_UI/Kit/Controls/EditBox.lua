@@ -157,7 +157,7 @@ UI.Define({
     { name = "numeric", default = false, set = function(self, v) self.kitEdit:SetNumeric(v) end },
     { name = "maxLetters", default = 0, set = function(self, v) self.kitEdit:SetMaxLetters(v or 0) end },
     { name = "maxBytes", default = 0, set = function(self, v) self.kitEdit:SetMaxBytes(v or 0) end },
-    { name = "readOnly", default = false },
+    { name = "readOnly", default = false, set = function(self, v) self.kitEdit:SetReadOnly(v) end },
     { name = "selectAllOnFocus", default = false },
     { name = "disabled", default = false, set = function(self, v)
       if v then self.kitEdit:ClearFocus() end
@@ -235,12 +235,6 @@ UI.Define({
     UI.Script(self.kitEdit, "OnTextChanged", function(edit, userInput)
       if self.kitSettingValue then return end
       local text = edit:GetText()
-      if self.kitProps.readOnly and text ~= self.kitProps.value then
-        self.kitSettingValue = true
-        edit:SetText(self.kitProps.value)
-        self.kitSettingValue = nil
-        return
-      end
       self.kitProps.value = text
       updateScroll(self)
       repaint(self)
