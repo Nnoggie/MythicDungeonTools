@@ -1,5 +1,5 @@
-## Interface: 120200, 120107, 120105
-# WOW_INTERFACE_TARGETS: standard-test, standard
+## Interface: 120200
+# WOW_INTERFACE_TARGETS: standard-test
 ## Title: Mythic Dungeon Tools (MDT) - UI
 ## Author: Nnoggie
 ## Version: @project-version@

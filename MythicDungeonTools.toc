@@ -1,8 +1,8 @@
-## Interface: 120200, 120107, 120105
-# WOW_INTERFACE_TARGETS: standard-test, standard
+## Interface: 120200
+# WOW_INTERFACE_TARGETS: standard-test
 ## Title: Mythic Dungeon Tools (MDT)
 ## Author: Nnoggie
-## Version: 6.3.35
+## Version: 6.4.0-alpha1
 ## X-Curse-Project-ID: 288981
 ## X-Wago-ID: rN4VrAKD
 ## Notes: Tool for planning and optimizing Mythic+ dungeon runs
