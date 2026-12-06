@@ -34,11 +34,10 @@ MDT.dungeonTotalCount[dungeonIndex] = { normal = 400 }
 MDT.mapPOIs[dungeonIndex] = {
   [1] = {
     [1] = {
-      ["template"] = "DeathReleasePinTemplate",
-      ["type"] = "graveyard",
+      ["type"] = "dungeonEntrance",
       ["x"] = 248.70555745877,
       ["y"] = -246.22239132748,
-      ["graveyardDescription"] = "",
+      ["sizeMult"] = 0.75,
     },
     [2] = {
       ["template"] = "DeathReleasePinTemplate",

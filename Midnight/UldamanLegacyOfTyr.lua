@@ -34,6 +34,12 @@ MDT.mapPOIs[dungeonIndex] = {
       ["y"] = -228.09070486075,
       ["graveyardDescription"] = "",
     },
+    [2] = {
+      ["type"] = "dungeonEntrance",
+      ["x"] = 163.9,
+      ["y"] = -286.3,
+      ["sizeMult"] = 1.275,
+    },
   },
 };
 
