@@ -12,8 +12,8 @@ MDT:RegisterDungeonLocation(dungeonIndex, {
 })
 
 MDT.dungeonMaps[dungeonIndex] = {
-  [0] = "",
-  [1] = {}, -- no map yet
+  [0] = "TheStoneCore",
+  [1] = "TheStoneCore1_",
 }
 
 MDT.dungeonSubLevels[dungeonIndex] = {
@@ -22,6 +22,15 @@ MDT.dungeonSubLevels[dungeonIndex] = {
 
 MDT.dungeonTotalCount[dungeonIndex] = { normal = 0 }
 
-MDT.mapPOIs[dungeonIndex] = {};
+MDT.mapPOIs[dungeonIndex] = {
+  [1] = {
+    [1] = {
+      ["type"] = "dungeonEntrance",
+      ["x"] = 455.1,
+      ["y"] = -536.1,
+      ["sizeMult"] = 1.2,
+    },
+  },
+};
 
 MDT.dungeonEnemies[dungeonIndex] = {};
