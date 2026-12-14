@@ -1,4 +1,4 @@
-local _, MDT = ...
+local addonName, MDT = ...
 
 local contentTypes = {
   LFR = "lfr",
@@ -30,11 +30,14 @@ local partyDifficultyToContent = {
 
 local eventFrame = CreateFrame("Frame")
 local ownsCombatLog = false
+local instanceTimer
+local writingCombatLog = false
 
--- Every explicit write releases ownership. We reclaim it only after our own start succeeds.
-hooksecurefunc("LoggingCombat", function(state)
-  if type(state) == "boolean" then ownsCombatLog = false end
-end)
+local function writeCombatLogState(enabled)
+  writingCombatLog = true
+  LoggingCombat(enabled)
+  writingCombatLog = false
+end
 
 local function getSettings()
   return MDT:GetDB().combatLogging
@@ -45,6 +48,7 @@ local function registerLoggingEvents()
   eventFrame:RegisterEvent("PLAYER_DIFFICULTY_CHANGED")
   eventFrame:RegisterEvent("ZONE_CHANGED_NEW_AREA")
   eventFrame:RegisterEvent("PLAYER_ENTERING_WORLD")
+  eventFrame:RegisterEvent("LOADING_SCREEN_DISABLED")
 end
 
 local function unregisterLoggingEvents()
@@ -52,11 +56,22 @@ local function unregisterLoggingEvents()
   eventFrame:UnregisterEvent("PLAYER_DIFFICULTY_CHANGED")
   eventFrame:UnregisterEvent("ZONE_CHANGED_NEW_AREA")
   eventFrame:UnregisterEvent("PLAYER_ENTERING_WORLD")
+  eventFrame:UnregisterEvent("LOADING_SCREEN_DISABLED")
 end
 
-local function delayedEvaluate()
-  C_Timer.After(1, function() MDT:CombatLogging_EvaluateInstanceLogging() end)
-  C_Timer.After(15, function() MDT:CombatLogging_EvaluateInstanceLogging() end)
+local function cancelInstanceCheck()
+  if instanceTimer then
+    instanceTimer:Cancel()
+    instanceTimer = nil
+  end
+end
+
+local function scheduleInstanceCheck()
+  cancelInstanceCheck()
+  instanceTimer = C_Timer.NewTimer(1, function()
+    instanceTimer = nil
+    MDT:CombatLogging_EvaluateInstanceLogging()
+  end)
 end
 
 function MDT:CombatLogging_GetCurrentInstanceContentType()
@@ -88,10 +103,10 @@ function MDT:CombatLogging_EvaluateInstanceLogging()
   local shouldLog = getSettings().enabled and self:CombatLogging_ShouldLogInstance()
   local isLogging = LoggingCombat()
   if shouldLog and not isLogging then
-    LoggingCombat(true)
+    writeCombatLogState(true)
     ownsCombatLog = LoggingCombat()
   elseif not shouldLog and ownsCombatLog and isLogging then
-    LoggingCombat(false)
+    writeCombatLogState(false)
   end
 end
 
@@ -101,19 +116,45 @@ function MDT:CombatLogging_SetEnabled(enabled)
     settings.enabled = true
     SetCVar("advancedCombatLogging", "1")
     registerLoggingEvents()
-    self:CombatLogging_EvaluateInstanceLogging()
-    delayedEvaluate()
+    scheduleInstanceCheck()
+    C_Timer.After(15, function()
+      if getSettings().enabled and not instanceTimer then self:CombatLogging_EvaluateInstanceLogging() end
+    end)
   else
     local wasEnabled = settings.enabled
     settings.enabled = false
+    cancelInstanceCheck()
     unregisterLoggingEvents()
     if wasEnabled then self:CombatLogging_EvaluateInstanceLogging() end
   end
 end
 
-eventFrame:SetScript("OnEvent", function()
+local function restoreCombatLog()
+  if not getSettings().enabled or not MDT:CombatLogging_ShouldLogInstance() or LoggingCombat() then return end
   MDT:CombatLogging_EvaluateInstanceLogging()
+  if not LoggingCombat() then scheduleInstanceCheck() end
+end
+
+hooksecurefunc("LoggingCombat", function(state)
+  if type(state) ~= "boolean" then return end
+  ownsCombatLog = false
+  if writingCombatLog or not getSettings().enabled or not MDT:CombatLogging_ShouldLogInstance() then return end
+
+  local caller = debugstack(3):match("[Aa][Dd][Dd][Oo][Nn][Ss][/\\]([^/\\]+)[/\\]")
+  if not caller or caller == addonName or caller:match("^Blizzard_") then return end
+
+  local message = state and MDT.L["combatLoggingRequestedOn"] or MDT.L["combatLoggingRequestedOff"]
+  print("|cffffd100MDT:|r "..message:format(caller))
+  if state or LoggingCombat() then return end
+  -- Archon's stop hook restarts unconditionally, even if an earlier hook already did.
+  if C_AddOns.IsAddOnLoaded("!ArchonLogger") then
+    C_Timer.After(0, restoreCombatLog)
+  else
+    restoreCombatLog()
+  end
 end)
+
+eventFrame:SetScript("OnEvent", scheduleInstanceCheck)
 
 if getSettings().enabled then MDT:CombatLogging_SetEnabled(true) end
 
