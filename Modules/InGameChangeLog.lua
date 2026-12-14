@@ -2,6 +2,15 @@ local _, MDT = ...
 
 MDT.changeLog = {
   {
+    tag = "6.3.36",
+    date = "2026-12-14",
+    notes = {
+      "With Mythic+ logging enabled, MDT now starts logging when you enter a Mythic dungeon, even if you don't start a key.",
+      "MDT no longer stops combat logs you or another addon started.",
+      "Error reports from PTR, XPTR and Beta now show 'Test client' instead of a region.",
+    },
+  },
+  {
     tag = "6.3.35",
     date = "2026-11-25",
     notes = {
@@ -13,14 +22,6 @@ MDT.changeLog = {
     date = "2026-11-16",
     notes = {
       "New option 'Show percentages with two decimal places' in Settings, off by default.",
-    },
-  },
-  {
-    tag = "6.3.33",
-    date = "2026-11-11",
-    notes = {
-      "Fixed a Lua error on Italian clients when showing an enemy's level.",
-      "Improved the French, Spanish, Italian, Korean, Brazilian Portuguese, Russian and Chinese translations.",
     },
   },
 }

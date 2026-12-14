@@ -1,3 +1,5 @@
-## 6.3.35 (2026-11-25)
+## 6.3.36 (2026-12-14)
 
-- The first time you open MDT, you can now pick its size: 85%, 100%, 120% or 140%.
+- With Mythic+ logging enabled, MDT now starts logging when you enter a Mythic dungeon, even if you don't start a key.
+- MDT no longer stops combat logs you or another addon started.
+- Error reports from PTR, XPTR and Beta now show 'Test client' instead of a region.
