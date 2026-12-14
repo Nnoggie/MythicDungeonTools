@@ -29,7 +29,12 @@ local partyDifficultyToContent = {
 }
 
 local eventFrame = CreateFrame("Frame")
-local hasSyncedState
+local ownsCombatLog = false
+
+-- Every explicit write releases ownership. We reclaim it only after our own start succeeds.
+hooksecurefunc("LoggingCombat", function(state)
+  if type(state) == "boolean" then ownsCombatLog = false end
+end)
 
 local function getSettings()
   return MDT:GetDB().combatLogging
@@ -54,15 +59,6 @@ local function delayedEvaluate()
   C_Timer.After(15, function() MDT:CombatLogging_EvaluateInstanceLogging() end)
 end
 
-function MDT:CombatLogging_GetCurrentCombatLoggingState()
-  return LoggingCombat() and true or false
-end
-
-function MDT:CombatLogging_SetCombatLoggingState(shouldLog, forceSync)
-  local wasLogging = self:CombatLogging_GetCurrentCombatLoggingState()
-  if forceSync or wasLogging ~= shouldLog then LoggingCombat(shouldLog) end
-end
-
 function MDT:CombatLogging_GetCurrentInstanceContentType()
   local _, instanceType, difficultyID = GetInstanceInfo()
   if instanceType == "raid" then return raidDifficultyToContent[difficultyID] end
@@ -81,26 +77,28 @@ end
 
 function MDT:CombatLogging_ShouldLogInstance()
   local contentType = self:CombatLogging_GetCurrentInstanceContentType()
+  -- Capture the opening combatant info before the keystone changes the difficulty.
+  if contentType == contentTypes.MYTHIC_DUNGEON and self:CombatLogging_IsContentEnabled(contentTypes.MYTHIC_PLUS) then
+    return true
+  end
   return contentType and self:CombatLogging_IsContentEnabled(contentType) or false
 end
 
-function MDT:CombatLogging_EvaluateInstanceLogging(forceDisable)
-  local settings = getSettings()
-  local shouldLog = not forceDisable and settings.enabled and self:CombatLogging_ShouldLogInstance() or false
-
-  if not hasSyncedState then
-    self:CombatLogging_SetCombatLoggingState(shouldLog, true)
-    hasSyncedState = true
-    return
+function MDT:CombatLogging_EvaluateInstanceLogging()
+  local shouldLog = getSettings().enabled and self:CombatLogging_ShouldLogInstance()
+  local isLogging = LoggingCombat()
+  if shouldLog and not isLogging then
+    LoggingCombat(true)
+    ownsCombatLog = LoggingCombat()
+  elseif not shouldLog and ownsCombatLog and isLogging then
+    LoggingCombat(false)
   end
-  self:CombatLogging_SetCombatLoggingState(shouldLog)
 end
 
 function MDT:CombatLogging_SetEnabled(enabled)
   local settings = getSettings()
   if enabled then
     settings.enabled = true
-    hasSyncedState = false
     SetCVar("advancedCombatLogging", "1")
     registerLoggingEvents()
     self:CombatLogging_EvaluateInstanceLogging()
@@ -109,7 +107,7 @@ function MDT:CombatLogging_SetEnabled(enabled)
     local wasEnabled = settings.enabled
     settings.enabled = false
     unregisterLoggingEvents()
-    if wasEnabled then self:CombatLogging_EvaluateInstanceLogging(true) end
+    if wasEnabled then self:CombatLogging_EvaluateInstanceLogging() end
   end
 end
 
