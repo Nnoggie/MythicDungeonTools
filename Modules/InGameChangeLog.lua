@@ -2,6 +2,13 @@ local _, MDT = ...
 
 MDT.changeLog = {
   {
+    tag = "6.3.38",
+    date = "2026-12-16",
+    notes = {
+      "Updated Russian translation.",
+    },
+  },
+  {
     tag = "6.3.37",
     date = "2026-12-14",
     notes = {
@@ -17,13 +24,6 @@ MDT.changeLog = {
       "With Mythic+ logging enabled, MDT now starts logging when you enter a Mythic dungeon, even if you don't start a key.",
       "MDT no longer stops combat logs you or another addon started.",
       "Error reports from PTR, XPTR and Beta now show 'Test client' instead of a region.",
-    },
-  },
-  {
-    tag = "6.3.35",
-    date = "2026-11-25",
-    notes = {
-      "The first time you open MDT, you can now pick its size: 85%, 100%, 120% or 140%.",
     },
   },
 }

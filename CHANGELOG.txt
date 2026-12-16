@@ -1,5 +1,3 @@
-## 6.3.37 (2026-12-14)
+## 6.3.38 (2026-12-16)
 
-- MDT now waits one second after the last zone or difficulty update before checking combat logging.
-- In content selected for logging, MDT warns you when another addon tries to turn combat logging on or off.
-- If another addon stops logging, MDT tries to restart it. When ArchonLogger is installed and loaded, MDT gives it the first chance to restart logging.
+- Updated Russian translation.
