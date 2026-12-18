@@ -13,7 +13,7 @@ MDT:RegisterDungeonLocation(dungeonIndex, {
 
 MDT.dungeonMaps[dungeonIndex] = {
   [0] = "",
-  [1] = {}, -- no map yet
+  [1] = { customTextures = 'Interface\\AddOns\\'..MDT.AddonName..'\\Midnight\\Textures\\ThraegarsStand' }
 }
 
 MDT.dungeonSubLevels[dungeonIndex] = {
