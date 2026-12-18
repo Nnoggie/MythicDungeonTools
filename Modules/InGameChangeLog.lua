@@ -2,25 +2,28 @@ local _, MDT = ...
 
 MDT.changeLog = {
   {
-    tag = "6.3.35",
-    date = "2026-11-25",
+    tag = "6.3.38",
+    date = "2026-12-16",
     notes = {
-      "The first time you open MDT, you can now pick its size: 85%, 100%, 120% or 140%.",
+      "Updated Russian translation.",
     },
   },
   {
-    tag = "6.3.34",
-    date = "2026-11-16",
+    tag = "6.3.37",
+    date = "2026-12-14",
     notes = {
-      "New option 'Show percentages with two decimal places' in Settings, off by default.",
+      "MDT now waits one second after the last zone or difficulty update before checking combat logging.",
+      "In content selected for logging, MDT warns you when another addon tries to turn combat logging on or off.",
+      "If another addon stops logging, MDT tries to restart it. When ArchonLogger is installed and loaded, MDT gives it the first chance to restart logging.",
     },
   },
   {
-    tag = "6.3.33",
-    date = "2026-11-11",
+    tag = "6.3.36",
+    date = "2026-12-14",
     notes = {
-      "Fixed a Lua error on Italian clients when showing an enemy's level.",
-      "Improved the French, Spanish, Italian, Korean, Brazilian Portuguese, Russian and Chinese translations.",
+      "With Mythic+ logging enabled, MDT now starts logging when you enter a Mythic dungeon, even if you don't start a key.",
+      "MDT no longer stops combat logs you or another addon started.",
+      "Error reports from PTR, XPTR and Beta now show 'Test client' instead of a region.",
     },
   },
 }
