@@ -1172,7 +1172,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -380.217528,
           },
         },
-        ["patrolEstimated"] = true,
       },
       [5] = {
         ["x"] = 338.177415,
