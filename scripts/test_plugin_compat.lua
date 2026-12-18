@@ -140,10 +140,20 @@ legacyData.dungeonTotalCount[900] = { normal = 1 }
 legacyData.mapPOIs[900] = {}
 legacyData.scaleMultiplier[900] = 1
 legacyData.zoneIdToDungeonIdx[999] = 900
+-- Dungeon 901 is also shipped by MDT, so MDT's data must win.
+legacyData.dungeonList[901] = "Legacy Dungeon"
+legacyData.mapInfo[901] = { shortName = "legacyShort" }
+legacyData.dungeonSubLevels[901] = { "Legacy Floor", "Legacy Second Floor" }
+legacyData.dungeonEnemies[901] = { { name = "Legacy Enemy" } }
+legacyData.dungeonMaps[901] = {}
+legacyData.dungeonTotalCount[901] = { normal = 2 }
+legacyData.mapPOIs[901] = {}
+legacyData.scaleMultiplier[901] = 2
+legacyData.zoneIdToDungeonIdx[998] = 901
 
 API:RegisterUIInitializer(function(UI)
   legacyInitialized = true
-  UI:RegisterDungeonData(legacyData, { { name = "Legacy Season", dungeons = { 900 } } })
+  UI:RegisterDungeonData(legacyData, { { name = "Legacy Season", dungeons = { 900, 901 } } })
 end)
 
 local actualLegacy = arg[2] and loadLegacy(arg[2])
@@ -158,15 +168,15 @@ local ui = {
     ["Legacy Floor"] = "Localized Floor",
     ["Legacy Season"] = "Localized Season",
   }, { __index = function(_, key) return key end }),
-  dungeonEnemies = {},
-  dungeonList = {},
-  dungeonMaps = {},
-  dungeonSubLevels = {},
-  dungeonTotalCount = {},
-  mapInfo = {},
-  mapPOIs = {},
-  scaleMultiplier = {},
-  zoneIdToDungeonIdx = {},
+  dungeonEnemies = { [901] = {} },
+  dungeonList = { [901] = "Shipped Dungeon" },
+  dungeonMaps = { [901] = {} },
+  dungeonSubLevels = { [901] = { "Shipped Floor" } },
+  dungeonTotalCount = { [901] = { normal = 1 } },
+  mapInfo = { [901] = { shortName = "Shipped Short" } },
+  mapPOIs = { [901] = {} },
+  scaleMultiplier = { [901] = 1 },
+  zoneIdToDungeonIdx = { [997] = 901 },
   seasonList = {},
   dungeonSelectionToIndex = {},
 }
@@ -208,6 +218,13 @@ assert(ui.mapInfo[900].shortName == "Localized Short")
 assert(ui.dungeonSubLevels[900][1] == "Localized Floor")
 assert(ui.seasonList[1] == "Localized Season")
 assert(ui.dungeonSelectionToIndex[1][1] == 900)
+assert(ui.dungeonSelectionToIndex[1][2] == 901)
+assert(ui.dungeonList[901] == "Shipped Dungeon")
+assert(#ui.dungeonSubLevels[901] == 1 and ui.dungeonSubLevels[901][1] == "Shipped Floor")
+assert(#ui.dungeonEnemies[901] == 0)
+assert(ui.dungeonTotalCount[901].normal == 1 and ui.scaleMultiplier[901] == 1)
+assert(ui.mapInfo[901].shortName == "Shipped Short")
+assert(ui.zoneIdToDungeonIdx[997] == 901 and ui.zoneIdToDungeonIdx[998] == nil)
 if actualLegacy then
   assert(ui.dungeonList[2] == "Cathedral of Eternal Night")
   assert(ui.seasonList[2] == "War Within Season 3")

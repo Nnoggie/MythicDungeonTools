@@ -47,20 +47,34 @@ function pluginAPI:RegisterDungeonData(data, seasons)
   for key, value in pairs(data.L or {}) do
     if rawget(MDT.L, key) == nil then MDT.L[key] = value end
   end
+  -- A dungeon MDT already ships, such as one back in a new season, keeps MDT's data.
+  local shipped = {}
+  for dungeonIndex in pairs(data.dungeonList) do
+    if MDT.dungeonList[dungeonIndex] ~= nil then shipped[dungeonIndex] = true end
+  end
   for _, fieldName in ipairs(dungeonDataFields) do
     local source = data[fieldName]
     local target = MDT[fieldName]
     assert(type(source) == "table", "Missing dungeon data field: "..fieldName)
     assert(type(target) == "table", "Missing MythicDungeonTools data field: "..fieldName)
-    for key, value in pairs(source) do target[key] = value end
+    for key, value in pairs(source) do
+      local dungeonIndex = fieldName == "zoneIdToDungeonIdx" and value or key
+      if not shipped[dungeonIndex] then target[key] = value end
+    end
   end
 
-  for dungeonIndex, name in pairs(data.dungeonList) do MDT.dungeonList[dungeonIndex] = MDT.L[name] end
-  for _, info in pairs(data.mapInfo) do
-    if type(info) == "table" and type(info.shortName) == "string" then info.shortName = MDT.L[info.shortName] end
+  for dungeonIndex, name in pairs(data.dungeonList) do
+    if not shipped[dungeonIndex] then MDT.dungeonList[dungeonIndex] = MDT.L[name] end
   end
-  for _, sublevels in pairs(data.dungeonSubLevels) do
-    for sublevel, name in pairs(sublevels) do sublevels[sublevel] = MDT.L[name] end
+  for dungeonIndex, info in pairs(data.mapInfo) do
+    if not shipped[dungeonIndex] and type(info) == "table" and type(info.shortName) == "string" then
+      info.shortName = MDT.L[info.shortName]
+    end
+  end
+  for dungeonIndex, sublevels in pairs(data.dungeonSubLevels) do
+    if not shipped[dungeonIndex] then
+      for sublevel, name in pairs(sublevels) do sublevels[sublevel] = MDT.L[name] end
+    end
   end
 
   if seasons == nil then return end

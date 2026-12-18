@@ -29,7 +29,7 @@ return function(ctx)
 
   local startDungeon, startPreset = db.currentDungeonIdx, db.currentPreset[db.currentDungeonIdx]
   local otherDungeon
-  for _, dungeonIdx in ipairs(MDT.dungeonSelectionToIndex[1]) do
+  for _, dungeonIdx in ipairs(MDT.dungeonSelectionToIndex[db.selectedDungeonList]) do
     if dungeonIdx ~= startDungeon and MDT.dungeonList[dungeonIdx] then
       otherDungeon = dungeonIdx
       break

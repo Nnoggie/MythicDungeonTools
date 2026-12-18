@@ -66,7 +66,7 @@ local defaultSavedVars = {
       customPaletteValues = {},
       numberCustomColors = 12,
     },
-    currentDungeonIdx = 160, -- set this one every new season
+    currentDungeonIdx = 170, -- set this one every new season
     currentSection = "maps",
     latestDungeonSeen = 0,
     selectedDungeonList = 1,
