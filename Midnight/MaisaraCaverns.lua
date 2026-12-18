@@ -403,7 +403,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Frenzied Berserker",
     ["id"] = 248684,
     ["count"] = 5,
-    ["health"] = 1746672,
+    ["health"] = 6665848,
     ["scale"] = 0.8,
     ["displayId"] = 131683,
     ["creatureType"] = "Humanoid",
@@ -598,16 +598,13 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Keen Headhunter",
     ["id"] = 242964,
     ["count"] = 7,
-    ["health"] = 1518845,
+    ["health"] = 5999263,
     ["scale"] = 0.8,
     ["displayId"] = 131701,
     ["creatureType"] = "Humanoid",
     ["level"] = 90,
     ["spells"] = {
       [1255964] = {
-        ["interruptible"] = true,
-      },
-      [1255966] = {
       },
       [1266381] = {
         ["interruptible"] = true,
@@ -731,7 +728,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Dread Souleater",
     ["id"] = 248686,
     ["count"] = 15,
-    ["health"] = 2278268,
+    ["health"] = 9998772,
     ["scale"] = 1,
     ["displayId"] = 130882,
     ["creatureType"] = "Humanoid",
@@ -740,8 +737,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
       [1257088] = {
       },
       [1257155] = {
-      },
-      [1257160] = {
       },
     },
     ["clones"] = {
@@ -791,7 +786,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Ritual Hexxer",
     ["id"] = 248685,
     ["count"] = 7,
-    ["health"] = 1366961,
+    ["health"] = 5995423,
     ["scale"] = 0.9,
     ["displayId"] = 131690,
     ["creatureType"] = "Humanoid",
@@ -841,6 +836,17 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["y"] = -262.13614993508,
         ["g"] = 18,
         ["sublevel"] = 1,
+        ["patrol"] = {
+          [1] = {
+            ["x"] = 372.393321,
+            ["y"] = -259.931766,
+          },
+          [2] = {
+            ["x"] = 356.695957,
+            ["y"] = -270.102198,
+          },
+        },
+        ["patrolEstimated"] = true,
       },
       [7] = {
         ["x"] = 371.21373526324,
@@ -926,19 +932,15 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Hexbound Eagle",
     ["id"] = 249020,
     ["count"] = 3,
-    ["health"] = 1442903,
+    ["health"] = 6328502,
     ["scale"] = 0.8,
     ["displayId"] = 142403,
     ["creatureType"] = "Beast",
     ["level"] = 90,
     ["spells"] = {
-      [1256586] = {
-      },
       [1257780] = {
       },
       [1257781] = {
-      },
-      [1257782] = {
       },
     },
     ["clones"] = {
@@ -1006,15 +1008,13 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Hex Guardian",
     ["id"] = 253302,
     ["count"] = 15,
-    ["health"] = 2430152,
+    ["health"] = 10665633,
     ["scale"] = 1,
     ["displayId"] = 169,
     ["creatureType"] = "Undead",
     ["level"] = 91,
     ["spells"] = {
       [1258475] = {
-      },
-      [1258482] = {
       },
       [1258806] = {
         ["magic"] = true,
@@ -1057,7 +1057,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Warding Mask",
     ["id"] = 249002,
     ["count"] = 2,
-    ["health"] = 455654,
+    ["health"] = 1999754,
     ["scale"] = 0.7,
     ["displayId"] = 169,
     ["creatureType"] = "Undead",
@@ -1295,7 +1295,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Bramblemaw Bear",
     ["id"] = 249022,
     ["count"] = 5,
-    ["health"] = 1594787,
+    ["health"] = 6999140,
     ["scale"] = 0.8,
     ["displayId"] = 71577,
     ["creatureType"] = "Beast",
@@ -1419,11 +1419,13 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Mire Laborer",
     ["id"] = 248693,
     ["count"] = 1,
-    ["health"] = 987249,
+    ["health"] = 4332801,
     ["scale"] = 0.6,
     ["displayId"] = 130872,
     ["creatureType"] = "Humanoid",
     ["level"] = 90,
+    ["spells"] = {
+    },
     ["clones"] = {
       [1] = {
         ["x"] = 299.15681926144,
@@ -1632,7 +1634,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Hulking Juggernaut",
     ["id"] = 248678,
     ["count"] = 15,
-    ["health"] = 2733921,
+    ["health"] = 11990846,
     ["scale"] = 1,
     ["displayId"] = 100959,
     ["creatureType"] = "Beast",
@@ -1673,7 +1675,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Umbral Shadowbinder",
     ["id"] = 254740,
     ["count"] = 5,
-    ["health"] = 1366961,
+    ["health"] = 5991583,
     ["scale"] = 0.9,
     ["displayId"] = 131719,
     ["creatureType"] = "Humanoid",
@@ -1683,8 +1685,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["interruptible"] = true,
       },
       [1263336] = {
-      },
-      [1265832] = {
       },
     },
     ["clones"] = {
@@ -1788,7 +1788,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Restless Gnarldin",
     ["id"] = 249030,
     ["count"] = 15,
-    ["health"] = 2733921,
+    ["health"] = 11983166,
     ["scale"] = 1.6,
     ["displayId"] = 124058,
     ["creatureType"] = "Undead",
@@ -1797,8 +1797,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
       [1257895] = {
       },
       [1257898] = {
-      },
-      [1259274] = {
       },
       [1259631] = {
       },
@@ -1843,7 +1841,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Reanimated Warrior",
     ["id"] = 248692,
     ["count"] = 2,
-    ["health"] = 1594787,
+    ["health"] = 6990180,
     ["scale"] = 1,
     ["displayId"] = 125076,
     ["creatureType"] = "Undead",
@@ -2088,16 +2086,13 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Grim Skirmisher",
     ["id"] = 248690,
     ["count"] = 2,
-    ["health"] = 911307,
+    ["health"] = 3994389,
     ["scale"] = 1,
     ["displayId"] = 125075,
     ["creatureType"] = "Undead",
     ["level"] = 90,
     ["spells"] = {
-      [1270079] = {
-        ["magic"] = true,
-      },
-      [1270085] = {
+      [1257920] = {
       },
     },
     ["clones"] = {
@@ -2371,7 +2366,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Tormented Shade",
     ["id"] = 249036,
     ["count"] = 7,
-    ["health"] = 1366961,
+    ["health"] = 5991583,
     ["scale"] = 1,
     ["displayId"] = 131722,
     ["creatureType"] = "Undead",
@@ -2533,7 +2528,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Rokh'zal",
     ["id"] = 253683,
     ["count"] = 10,
-    ["health"] = 3797113,
+    ["health"] = 16643286,
     ["scale"] = 2,
     ["displayId"] = 138664,
     ["creatureType"] = "Humanoid",
@@ -2557,7 +2552,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Bound Defender",
     ["id"] = 249025,
     ["count"] = 15,
-    ["health"] = 2582037,
+    ["health"] = 11317435,
     ["scale"] = 1.5,
     ["displayId"] = 125072,
     ["creatureType"] = "Undead",
@@ -2565,11 +2560,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["spells"] = {
       [1257546] = {
       },
-      [1259274] = {
-      },
       [1259651] = {
-      },
-      [1259664] = {
       },
     },
     ["clones"] = {
@@ -2613,12 +2604,17 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Hollow Soulrender",
     ["id"] = 249024,
     ["count"] = 15,
-    ["health"] = 2278268,
+    ["health"] = 9992372,
     ["scale"] = 1.6,
     ["displayId"] = 125074,
     ["creatureType"] = "Undead",
     ["level"] = 91,
     ["spells"] = {
+      [1257666] = {
+        ["curse"] = true,
+      },
+      [1257707] = {
+      },
       [1259677] = {
       },
       [1264327] = {
@@ -2653,7 +2649,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Muro'jin",
     ["id"] = 247570,
     ["count"] = 0,
-    ["health"] = 8543503,
+    ["health"] = 35937022,
     ["scale"] = 1,
     ["displayId"] = 130699,
     ["creatureType"] = "Humanoid",
@@ -2667,6 +2663,8 @@ MDT.dungeonEnemies[dungeonIndex] = {
       [1249789] = {
       },
       [1249989] = {
+      },
+      [1260643] = {
       },
       [1260648] = {
       },
@@ -2696,7 +2694,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Nekraxx",
     ["id"] = 247572,
     ["count"] = 0,
-    ["health"] = 8543503,
+    ["health"] = 35937022,
     ["scale"] = 1,
     ["displayId"] = 130705,
     ["creatureType"] = "Beast",
@@ -2715,6 +2713,8 @@ MDT.dungeonEnemies[dungeonIndex] = {
       [1249479] = {
       },
       [1249638] = {
+      },
+      [1249793] = {
       },
       [1249947] = {
       },
@@ -2738,7 +2738,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Vordaza",
     ["id"] = 248595,
     ["count"] = 0,
-    ["health"] = 9113070,
+    ["health"] = 38354237,
     ["scale"] = 1,
     ["displayId"] = 131548,
     ["creatureType"] = "Humanoid",
@@ -2794,7 +2794,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Rak'tul",
     ["id"] = 248605,
     ["count"] = 0,
-    ["health"] = 13448107,
+    ["health"] = 56630737,
     ["scale"] = 1,
     ["displayId"] = 131550,
     ["creatureType"] = "Undead",
@@ -2847,7 +2847,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Unstable Phantom",
     ["id"] = 250443,
     ["count"] = 0,
-    ["health"] = 1265704,
+    ["health"] = 5551318,
     ["scale"] = 1,
     ["displayId"] = 140143,
     ["creatureType"] = "Undead",
@@ -2869,7 +2869,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Soulbind Totem",
     ["id"] = 251047,
     ["count"] = 0,
-    ["health"] = 253141,
+    ["health"] = 1110975,
     ["scale"] = 1,
     ["displayId"] = 137911,
     ["creatureType"] = "Not specified",
@@ -2893,17 +2893,13 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Zaib'yan",
     ["id"] = 253458,
     ["count"] = 7,
-    ["health"] = 607538,
+    ["health"] = 2664632,
     ["scale"] = 1,
     ["displayId"] = 131679,
     ["creatureType"] = "Humanoid",
     ["level"] = 91,
     ["spells"] = {
       [1259882] = {
-      },
-      [1259887] = {
-      },
-      [1262900] = {
       },
     },
     ["clones"] = {
@@ -2919,7 +2915,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Gloomwing Bat",
     ["id"] = 253473,
     ["count"] = 5,
-    ["health"] = 1366961,
+    ["health"] = 5999263,
     ["scale"] = 1,
     ["displayId"] = 114972,
     ["creatureType"] = "Beast",
@@ -2927,8 +2923,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["spells"] = {
       [1259182] = {
         ["interruptible"] = true,
-      },
-      [1259183] = {
       },
     },
     ["clones"] = {
@@ -3030,7 +3024,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Death's Grasp",
     ["id"] = 253701,
     ["count"] = 0,
-    ["health"] = 227827,
+    ["health"] = 998597,
     ["scale"] = 1,
     ["displayId"] = 169,
     ["creatureType"] = "Not specified",
@@ -3052,15 +3046,13 @@ MDT.dungeonEnemies[dungeonIndex] = {
     ["name"] = "Rokh'zal",
     ["id"] = 254233,
     ["count"] = 0,
-    ["health"] = 3948997,
+    ["health"] = 17309018,
     ["scale"] = 1,
     ["displayId"] = 138234,
     ["creatureType"] = "Humanoid",
     ["level"] = 91,
     ["spells"] = {
       [1259772] = {
-      },
-      [1259777] = {
       },
     },
     ["clones"] = {

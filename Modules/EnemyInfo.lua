@@ -333,7 +333,8 @@ local function linkSpells(card)
   if not enemy or #items < 1 then return end
   local distribution = (UnitInRaid("player") and "RAID") or (IsInGroup() and "PARTY")
   if not distribution then return end
-  C_ChatInfo.SendChatMessage(string.format(L["MDT: Spells for %s:"], L[enemy.name]), distribution)
+  local clone = enemy.clones[card.cloneIdx]
+  C_ChatInfo.SendChatMessage(string.format(L["MDT: Spells for %s:"], L[clone and clone.name or enemy.name]), distribution)
   for i, item in ipairs(items) do
     C_ChatInfo.SendChatMessage(i..". "..(C_Spell.GetSpellLink(item.spellId) or item.name), distribution)
   end
@@ -398,7 +399,7 @@ local function fill(card, blip)
   local layout = LAYOUT[card.kind]
   local pinned = card.kind == "pinned"
   card.blip, card.enemyIdx, card.cloneIdx = blip, blip.enemyIdx, blip.cloneIdx
-  card.spells = spellItems(data.spells, layout.font.body)
+  card.spells = spellItems(clone.spells or data.spells, layout.font.body)
   local health = MDT:CalculateEnemyHealth(data.isBoss or false, data.health, db.currentDifficulty, data.ignoreFortified)
   local count = MDT:GetCloneEnemyForces(data, clone)
   local content = card.content
@@ -407,7 +408,7 @@ local function fill(card, blip)
   content:SetWidth(contentWidth)
   content:Batch(function()
     -- G45: Unleashed Imp #2. A long name wraps rather than running under the button.
-    local title = L[data.name]
+    local title = L[clone.name or data.name]
     if clone.g then title = string.format(L["G%d:"], clone.g).." "..title end
     if not data.isBoss then title = title.." #"..blip.cloneIdx end
     local header = UI.Row(content, { id = "header", gap = "sm", valign = "center" })

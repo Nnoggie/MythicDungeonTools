@@ -115,12 +115,12 @@ function Model.SummarizePull(pull, ctx)
           health = health + ctx.healthOf(enemy)
           baseHealth = baseHealth + (enemy.health or 0)
           isBoss = isBoss or enemy.isBoss == true
-          local key = enemyIdx.."\1"..count
+          local key = enemyIdx.."\1"..count.."\1"..(clone.name or "")
           local entry = byKey[key]
           if not entry then
             entry = {
               enemyIdx = enemyIdx, cloneIdx = cloneIdx, npcId = enemy.id, displayId = enemy.displayId, quantity = 0, count = count,
-              name = enemy.name, level = enemy.level, creatureType = enemy.creatureType, baseHealth = enemy.health,
+              name = clone.name or enemy.name, level = enemy.level, creatureType = enemy.creatureType, baseHealth = enemy.health,
               ignoreFortified = enemy.ignoreFortified, isBoss = enemy.isBoss == true,
             }
             byKey[key] = entry
@@ -134,6 +134,7 @@ function Model.SummarizePull(pull, ctx)
   end
   table.sort(portraits, function(a, b)
     if a.count ~= b.count then return a.count > b.count end
+    if a.enemyIdx == b.enemyIdx then return a.cloneIdx < b.cloneIdx end
     return a.enemyIdx < b.enemyIdx
   end)
   for i = #portraits, MAX_PORTRAITS + 1, -1 do portraits[i] = nil end
@@ -160,26 +161,36 @@ end
 ---@return MDT.PullCaster[]
 function Model.PullCasters(pull, enemies)
   local casters = {}
+  local function interrupts(spells)
+    local ids = {}
+    for id, spell in pairs(spells) do
+      if spell.interruptible then ids[#ids + 1] = id end
+    end
+    table.sort(ids)
+    return ids
+  end
   for enemyIdx, clones in pairs(pull) do
     local enemy = tonumber(enemyIdx) and enemies[enemyIdx]
     if enemy and enemy.spells then
+      local spellIds = interrupts(enemy.spells)
+      local function entry(stands, cloneIdx, clone, ids)
+        return {
+          enemyIdx = enemyIdx, name = clone and clone.name or enemy.name, displayId = enemy.displayId, iconTexture = enemy.iconTexture,
+          count = stands, cloneIdx = not enemy.isBoss and cloneIdx or nil, spellIds = ids or spellIds,
+        }
+      end
       local cloneIdxs = {}
       for _, cloneIdx in pairs(clones) do
-        if enemy.clones[cloneIdx] then cloneIdxs[#cloneIdxs + 1] = cloneIdx end
+        local clone = enemy.clones[cloneIdx]
+        if clone and (clone.spells or clone.name) then
+          local ids = clone.spells and interrupts(clone.spells) or spellIds
+          if #ids > 0 then casters[#casters + 1] = entry(1, cloneIdx, clone, ids) end
+        elseif clone then
+          cloneIdxs[#cloneIdxs + 1] = cloneIdx
+        end
       end
       table.sort(cloneIdxs)
       local count = #cloneIdxs
-      local spellIds = {}
-      for spellId, spell in pairs(enemy.spells) do
-        if spell.interruptible then spellIds[#spellIds + 1] = spellId end
-      end
-      table.sort(spellIds)
-      local function entry(stands, cloneIdx)
-        return {
-          enemyIdx = enemyIdx, name = enemy.name, displayId = enemy.displayId, iconTexture = enemy.iconTexture,
-          count = stands, cloneIdx = not enemy.isBoss and cloneIdx or nil, spellIds = spellIds,
-        }
-      end
       if count > 0 and #spellIds == 1 then
         casters[#casters + 1] = entry(count, count == 1 and cloneIdxs[1] or nil)
       elseif #spellIds > 1 then

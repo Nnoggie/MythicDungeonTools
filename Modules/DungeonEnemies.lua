@@ -396,7 +396,7 @@ local createEnemyContextMenu = function(frame)
     end, "ClearAllMarkers")
   end }
   MDT:CreateContextMenu(MDT.main_frame, {
-    { kind = "title", text = L[frame.data.name] },
+    { kind = "title", text = L[frame.clone.name or frame.data.name] },
     { kind = "submenu", text = L["Set Target Marker"], items = markers },
     { text = L["Open Enemy Info"], onSelect = function() MDT:ShowEnemyInfoFrame(frame) end },
   })
