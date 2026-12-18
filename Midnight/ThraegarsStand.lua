@@ -52,8 +52,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 14,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 728.213,
-        ["originY"] = -376.117,
       },
       [2] = {
         ["x"] = 661.024731,
@@ -61,8 +59,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 13,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 664.036,
-        ["originY"] = -452.524,
       },
       [3] = {
         ["x"] = 709.642873,
@@ -70,8 +66,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 6,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 707.146,
-        ["originY"] = -453.53,
       },
       [4] = {
         ["x"] = 685.680185,
@@ -79,8 +73,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 10,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 686.402,
-        ["originY"] = -442.094,
       },
       [5] = {
         ["x"] = 637.841584,
@@ -88,8 +80,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 22,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 636.663,
-        ["originY"] = -414.057,
       },
       [6] = {
         ["x"] = 732.835814,
@@ -179,9 +169,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -422.486246,
           },
         },
-        ["originX"] = 731.68,
-        ["originY"] = -416.867,
-        ["patrolKind"] = "segment",
       },
       [7] = {
         ["x"] = 635.411968,
@@ -189,8 +176,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 26,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 635.267,
-        ["originY"] = -380.492,
       },
       [8] = {
         ["x"] = 688.73924,
@@ -198,8 +183,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 28,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 693.416,
-        ["originY"] = -304.858,
       },
     },
   },
@@ -255,8 +238,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -357.046423,
           },
         },
-        ["originX"] = 723.353,
-        ["originY"] = -339.836,
       },
       [2] = {
         ["x"] = 674.257913,
@@ -282,9 +263,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -442.344095,
           },
         },
-        ["originX"] = 674.258,
-        ["originY"] = -445.447,
-        ["patrolKind"] = "segment",
       },
       [3] = {
         ["x"] = 722.621125,
@@ -302,9 +280,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -435.060164,
           },
         },
-        ["originX"] = 723.86,
-        ["originY"] = -435.337,
-        ["patrolKind"] = "segment",
       },
       [4] = {
         ["x"] = 656.680819,
@@ -312,8 +287,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 20,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 655.938,
-        ["originY"] = -406.242,
       },
       [5] = {
         ["x"] = 656.680819,
@@ -321,8 +294,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 20,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 656.951,
-        ["originY"] = -400.104,
       },
       [6] = {
         ["x"] = 680.483074,
@@ -330,8 +301,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 16,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 681.519,
-        ["originY"] = -406.318,
       },
       [7] = {
         ["x"] = 684.662914,
@@ -417,9 +386,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -343.858204,
           },
         },
-        ["originX"] = 679.072,
-        ["originY"] = -353.917,
-        ["patrolKind"] = "return",
       },
       [8] = {
         ["x"] = 691.42724,
@@ -427,8 +393,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 28,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 691.547,
-        ["originY"] = -298.079,
       },
     },
   },
@@ -452,8 +416,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 71,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 704.241,
-        ["originY"] = -474.152,
       },
       [2] = {
         ["x"] = 699.162602,
@@ -461,8 +423,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 71,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 700.199,
-        ["originY"] = -474.59,
       },
       [3] = {
         ["x"] = 701.914873,
@@ -470,8 +430,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 6,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 704.515,
-        ["originY"] = -453.655,
       },
       [4] = {
         ["x"] = 730.25261,
@@ -479,8 +437,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 2,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 726.54,
-        ["originY"] = -458.042,
       },
       [5] = {
         ["x"] = 714.83043,
@@ -488,8 +444,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 2,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 721.798,
-        ["originY"] = -460.046,
       },
       [6] = {
         ["x"] = 656.892694,
@@ -507,8 +461,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -421.880561,
           },
         },
-        ["originX"] = 656.489,
-        ["originY"] = -422.712,
       },
       [7] = {
         ["x"] = 653.028694,
@@ -516,8 +468,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 70,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 650.977,
-        ["originY"] = -421.695,
       },
       [8] = {
         ["x"] = 649.164694,
@@ -525,8 +475,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 70,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 650.8,
-        ["originY"] = -423.515,
       },
       [9] = {
         ["x"] = 690.402051,
@@ -534,8 +482,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 15,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 683.351,
-        ["originY"] = -420.708,
       },
       [10] = {
         ["x"] = 682.690961,
@@ -543,8 +489,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 15,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 680.188,
-        ["originY"] = -420.427,
       },
       [11] = {
         ["x"] = 684.347074,
@@ -552,8 +496,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 16,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 685.862,
-        ["originY"] = -394.474,
       },
       [12] = {
         ["x"] = 676.619074,
@@ -561,8 +503,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 16,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 683.388,
-        ["originY"] = -394.794,
       },
       [13] = {
         ["x"] = 636.607551,
@@ -570,8 +510,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 25,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 636.537,
-        ["originY"] = -401.074,
       },
       [14] = {
         ["x"] = 628.879551,
@@ -579,8 +517,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 25,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 634.374,
-        ["originY"] = -402.595,
       },
       [15] = {
         ["x"] = 742.071125,
@@ -588,8 +524,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 4,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 746.912,
-        ["originY"] = -427.502,
       },
       [16] = {
         ["x"] = 749.799125,
@@ -597,8 +531,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 4,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 747.869,
-        ["originY"] = -424.841,
       },
       [17] = {
         ["x"] = 679.017316,
@@ -606,8 +538,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 21,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 676.822,
-        ["originY"] = -383.899,
       },
       [18] = {
         ["x"] = 675.153316,
@@ -615,8 +545,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 21,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 674.458,
-        ["originY"] = -382.997,
       },
       [19] = {
         ["x"] = 745.405977,
@@ -624,8 +552,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 8,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 746.802,
-        ["originY"] = -404.6,
       },
       [20] = {
         ["x"] = 753.133977,
@@ -633,8 +559,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 8,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 748.344,
-        ["originY"] = -400.108,
       },
       [21] = {
         ["x"] = 739.771869,
@@ -642,8 +566,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 11,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 741.428,
-        ["originY"] = -379.675,
       },
       [22] = {
         ["x"] = 732.043869,
@@ -651,8 +573,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 11,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 740.503,
-        ["originY"] = -377.893,
       },
       [23] = {
         ["x"] = 747.499869,
@@ -660,8 +580,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 11,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 742.248,
-        ["originY"] = -376.872,
       },
       [24] = {
         ["x"] = 687.350914,
@@ -669,8 +587,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 24,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 682.819,
-        ["originY"] = -353.202,
       },
       [25] = {
         ["x"] = 671.894914,
@@ -678,8 +594,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 24,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 676.297,
-        ["originY"] = -351.948,
       },
       [26] = {
         ["x"] = 679.622914,
@@ -687,8 +601,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 24,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 681.292,
-        ["originY"] = -350.891,
       },
       [27] = {
         ["x"] = 732.651906,
@@ -696,8 +608,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 19,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 730.131,
-        ["originY"] = -345.221,
       },
       [28] = {
         ["x"] = 732.651906,
@@ -705,8 +615,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 19,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 737.242,
-        ["originY"] = -348.025,
       },
       [29] = {
         ["x"] = 724.923906,
@@ -714,8 +622,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 19,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 728.589,
-        ["originY"] = -343.875,
       },
     },
   },
@@ -741,8 +647,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 1,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 702.444,
-        ["originY"] = -482.301,
       },
       [2] = {
         ["x"] = 698.060847,
@@ -750,8 +654,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 1,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 701.032,
-        ["originY"] = -484.415,
       },
       [3] = {
         ["x"] = 695.204847,
@@ -759,8 +661,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 1,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 700.651,
-        ["originY"] = -482.987,
       },
       [4] = {
         ["x"] = 700.916847,
@@ -768,8 +668,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 1,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 701.501,
-        ["originY"] = -481.95,
       },
       [5] = {
         ["x"] = 703.772847,
@@ -777,8 +675,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 1,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 702.04,
-        ["originY"] = -483.782,
       },
       [6] = {
         ["x"] = 664.974648,
@@ -786,8 +682,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 13,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 659.63,
-        ["originY"] = -452.839,
       },
       [7] = {
         ["x"] = 661.024731,
@@ -795,8 +689,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 13,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 659.185,
-        ["originY"] = -456.272,
       },
       [8] = {
         ["x"] = 667.415831,
@@ -804,8 +696,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 13,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 659.877,
-        ["originY"] = -453.893,
       },
       [9] = {
         ["x"] = 657.074814,
@@ -813,8 +703,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 13,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 658.282,
-        ["originY"] = -451.621,
       },
       [10] = {
         ["x"] = 654.633631,
@@ -822,8 +710,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 13,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 659.595,
-        ["originY"] = -455.175,
       },
       [11] = {
         ["x"] = 702.922873,
@@ -831,8 +717,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 6,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 703.127,
-        ["originY"] = -450.46,
       },
       [12] = {
         ["x"] = 708.634873,
@@ -840,8 +724,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 6,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 708.327,
-        ["originY"] = -450.705,
       },
       [13] = {
         ["x"] = 741.187626,
@@ -849,8 +731,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 3,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 735.182,
-        ["originY"] = -439.175,
       },
       [14] = {
         ["x"] = 735.475626,
@@ -858,8 +738,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 3,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 734.24,
-        ["originY"] = -438.825,
       },
       [15] = {
         ["x"] = 732.619626,
@@ -867,8 +745,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 3,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 733.771,
-        ["originY"] = -441.289,
       },
       [16] = {
         ["x"] = 729.763626,
@@ -876,8 +752,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 3,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 733.21,
-        ["originY"] = -440.095,
       },
       [17] = {
         ["x"] = 738.331626,
@@ -885,8 +759,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 3,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 734.78,
-        ["originY"] = -440.656,
       },
       [18] = {
         ["x"] = 683.339074,
@@ -894,8 +766,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 16,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 680.718,
-        ["originY"] = -397.639,
       },
       [19] = {
         ["x"] = 686.195074,
@@ -903,8 +773,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 16,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 681.479,
-        ["originY"] = -397.175,
       },
       [20] = {
         ["x"] = 680.483074,
@@ -912,8 +780,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 16,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 679.212,
-        ["originY"] = -398.411,
       },
       [21] = {
         ["x"] = 677.627074,
@@ -921,8 +787,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 16,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 678.956,
-        ["originY"] = -400.593,
       },
       [22] = {
         ["x"] = 635.599551,
@@ -930,8 +794,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 25,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 634.167,
-        ["originY"] = -392.171,
       },
       [23] = {
         ["x"] = 629.887551,
@@ -939,8 +801,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 25,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 629.622,
-        ["originY"] = -390.452,
       },
       [24] = {
         ["x"] = 638.455551,
@@ -948,8 +808,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 25,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 635.523,
-        ["originY"] = -394.399,
       },
       [25] = {
         ["x"] = 627.031551,
@@ -957,8 +815,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 25,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 629.359,
-        ["originY"] = -401.804,
       },
       [26] = {
         ["x"] = 632.743551,
@@ -966,8 +822,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 25,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 629.622,
-        ["originY"] = -393.092,
       },
       [27] = {
         ["x"] = 740.223125,
@@ -975,8 +829,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 4,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 743.403,
-        ["originY"] = -426.632,
       },
       [28] = {
         ["x"] = 751.647125,
@@ -984,8 +836,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 4,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 748.154,
-        ["originY"] = -431.591,
       },
       [29] = {
         ["x"] = 745.935125,
@@ -993,8 +843,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 4,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 743.337,
-        ["originY"] = -428.4,
       },
       [30] = {
         ["x"] = 719.500149,
@@ -1002,8 +850,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 9,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 723.5,
-        ["originY"] = -411.317,
       },
       [31] = {
         ["x"] = 732.940149,
@@ -1011,8 +857,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 9,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 727.599,
-        ["originY"] = -409.822,
       },
       [32] = {
         ["x"] = 726.220149,
@@ -1020,8 +864,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 9,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 725.977,
-        ["originY"] = -408.266,
       },
       [33] = {
         ["x"] = 726.220149,
@@ -1029,8 +871,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 9,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 724.704,
-        ["originY"] = -412.266,
       },
       [34] = {
         ["x"] = 742.549977,
@@ -1038,8 +878,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 8,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 744.503,
-        ["originY"] = -399.298,
       },
       [35] = {
         ["x"] = 748.261977,
@@ -1047,8 +885,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 8,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 745.388,
-        ["originY"] = -399.693,
       },
       [36] = {
         ["x"] = 739.771869,
@@ -1056,8 +892,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 11,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 745.813,
-        ["originY"] = -376.528,
       },
       [37] = {
         ["x"] = 745.483869,
@@ -1065,8 +899,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 11,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 746.417,
-        ["originY"] = -373.145,
       },
       [38] = {
         ["x"] = 734.059869,
@@ -1074,8 +906,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 11,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 744.596,
-        ["originY"] = -377.68,
       },
       [39] = {
         ["x"] = 645.916555,
@@ -1083,8 +913,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 27,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 642.957,
-        ["originY"] = -358.505,
       },
       [40] = {
         ["x"] = 640.204555,
@@ -1092,8 +920,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 27,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 640.642,
-        ["originY"] = -357.818,
       },
       [41] = {
         ["x"] = 643.060555,
@@ -1101,8 +927,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 27,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 642.811,
-        ["originY"] = -356.817,
       },
       [42] = {
         ["x"] = 717.592493,
@@ -1110,8 +934,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 18,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 715.927,
-        ["originY"] = -361.983,
       },
       [43] = {
         ["x"] = 723.304493,
@@ -1119,8 +941,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 18,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 715.966,
-        ["originY"] = -361.216,
       },
       [44] = {
         ["x"] = 714.736493,
@@ -1128,8 +948,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 18,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 715.986,
-        ["originY"] = -360.29,
       },
       [45] = {
         ["x"] = 726.160493,
@@ -1137,8 +955,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 18,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 717.104,
-        ["originY"] = -359.648,
       },
       [46] = {
         ["x"] = 720.448493,
@@ -1146,8 +962,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 18,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 717.066,
-        ["originY"] = -358.394,
       },
       [47] = {
         ["x"] = 734.499906,
@@ -1155,8 +969,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 19,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 736.115,
-        ["originY"] = -346.919,
       },
       [48] = {
         ["x"] = 723.075906,
@@ -1164,8 +976,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 19,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 727.824,
-        ["originY"] = -342.394,
       },
       [49] = {
         ["x"] = 728.787906,
@@ -1173,8 +983,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 19,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 735.566,
-        ["originY"] = -345.398,
       },
     },
   },
@@ -1231,9 +1039,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -470.219287,
           },
         },
-        ["originX"] = 702.789,
-        ["originY"] = -476.638,
-        ["patrolKind"] = "segment",
       },
       [2] = {
         ["x"] = 685.680185,
@@ -1241,8 +1046,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 10,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 684.707,
-        ["originY"] = -439.001,
       },
       [3] = {
         ["x"] = 722.54152,
@@ -1250,8 +1053,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 2,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 721.618,
-        ["originY"] = -454.427,
       },
       [4] = {
         ["x"] = 674.979871,
@@ -1259,8 +1060,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 15,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 677.944,
-        ["originY"] = -420.133,
       },
       [5] = {
         ["x"] = 630.113584,
@@ -1268,8 +1067,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 22,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 632.507,
-        ["originY"] = -415.076,
       },
       [6] = {
         ["x"] = 633.977584,
@@ -1277,8 +1074,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 22,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 632.763,
-        ["originY"] = -418.351,
       },
       [7] = {
         ["x"] = 726.220149,
@@ -1286,8 +1081,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 9,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 728.99,
-        ["originY"] = -406.209,
       },
       [8] = {
         ["x"] = 671.289316,
@@ -1295,8 +1088,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 21,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 673.235,
-        ["originY"] = -386.407,
       },
       [9] = {
         ["x"] = 737.677977,
@@ -1304,8 +1095,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 8,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 741.404,
-        ["originY"] = -403.321,
       },
       [10] = {
         ["x"] = 635.411968,
@@ -1313,8 +1102,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 26,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 635.557,
-        ["originY"] = -375.769,
       },
       [11] = {
         ["x"] = 724.923906,
@@ -1322,8 +1109,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 19,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 731.665,
-        ["originY"] = -349.251,
       },
       [12] = {
         ["x"] = 696.46724,
@@ -1331,8 +1116,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 28,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 699.067,
-        ["originY"] = -307.085,
       },
       [13] = {
         ["x"] = 704.19524,
@@ -1340,8 +1123,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 28,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 697.581,
-        ["originY"] = -295.379,
       },
     },
   },
@@ -1371,8 +1152,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 28,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 700.725,
-        ["originY"] = -301.596,
       },
       [2] = {
         ["x"] = 722.54152,
@@ -1380,8 +1159,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 2,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 720.21,
-        ["originY"] = -457.88,
       },
       [3] = {
         ["x"] = 653.736923,
@@ -1389,8 +1166,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 17,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 654.246,
-        ["originY"] = -427.916,
       },
       [4] = {
         ["x"] = 682.690961,
@@ -1398,8 +1173,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 15,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 689.812,
-        ["originY"] = -423.714,
       },
       [5] = {
         ["x"] = 665.673157,
@@ -1469,9 +1242,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -379.422807,
           },
         },
-        ["originX"] = 665.977,
-        ["originY"] = -376.971,
-        ["patrolKind"] = "return",
       },
       [6] = {
         ["x"] = 724.327646,
@@ -1497,8 +1267,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -376.509437,
           },
         },
-        ["originX"] = 729.56,
-        ["originY"] = -379.462,
       },
       [7] = {
         ["x"] = 674.582914,
@@ -1506,8 +1274,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 24,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 678.634,
-        ["originY"] = -350.422,
       },
     },
   },
@@ -1535,8 +1301,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 16,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 674.946,
-        ["originY"] = -398.232,
       },
     },
   },
@@ -1575,8 +1339,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["y"] = -251.810819,
         ["g"] = 29,
         ["sublevel"] = 1,
-        ["originX"] = 652.585,
-        ["originY"] = -251.811,
       },
     },
   },
@@ -1614,8 +1376,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["y"] = -261.0816,
         ["g"] = 29,
         ["sublevel"] = 1,
-        ["originX"] = 671.643,
-        ["originY"] = -261.082,
       },
     },
   },
@@ -1641,8 +1401,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 49,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 513.566,
-        ["originY"] = -111.552,
       },
       [2] = {
         ["x"] = 629.162009,
@@ -1650,8 +1408,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 30,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 629.162,
-        ["originY"] = -221.82,
       },
       [3] = {
         ["x"] = 608.206324,
@@ -1659,8 +1415,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 33,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 608.206,
-        ["originY"] = -191.436,
       },
       [4] = {
         ["x"] = 589.02005,
@@ -1668,8 +1422,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 38,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 589.02,
-        ["originY"] = -132.473,
       },
       [5] = {
         ["x"] = 535.970547,
@@ -1677,8 +1429,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 40,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 535.774,
-        ["originY"] = -157.371,
       },
       [6] = {
         ["x"] = 549.747218,
@@ -1686,8 +1436,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 41,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 553.032,
-        ["originY"] = -135.154,
       },
       [7] = {
         ["x"] = 494.93209,
@@ -1695,8 +1443,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 48,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 494.932,
-        ["originY"] = -144.509,
       },
     },
   },
@@ -1720,8 +1466,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 31,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 609.929,
-        ["originY"] = -218.924,
       },
       [2] = {
         ["x"] = 610.985125,
@@ -1729,8 +1473,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 31,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 612.041,
-        ["originY"] = -214.081,
       },
       [3] = {
         ["x"] = 539.834547,
@@ -1738,8 +1480,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 40,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 540.691,
-        ["originY"] = -153.148,
       },
       [4] = {
         ["x"] = 553.611218,
@@ -1747,8 +1487,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 41,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 551.454,
-        ["originY"] = -140.216,
       },
       [5] = {
         ["x"] = 557.475218,
@@ -1756,8 +1494,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 41,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 556.348,
-        ["originY"] = -132.256,
       },
       [6] = {
         ["x"] = 525.540754,
@@ -1765,8 +1501,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 44,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 524.204,
-        ["originY"] = -130.827,
       },
       [7] = {
         ["x"] = 517.812754,
@@ -1774,8 +1508,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 44,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 519.15,
-        ["originY"] = -132.364,
       },
       [8] = {
         ["x"] = 549.870815,
@@ -1783,8 +1515,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 47,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 545.529,
-        ["originY"] = -89.692,
       },
       [9] = {
         ["x"] = 517.657474,
@@ -1792,8 +1522,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 49,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 517.586,
-        ["originY"] = -108.097,
       },
       [10] = {
         ["x"] = 509.929474,
@@ -1801,8 +1529,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 49,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 510.228,
-        ["originY"] = -107.537,
       },
       [11] = {
         ["x"] = 406.071014,
@@ -1810,8 +1536,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 52,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 403.679,
-        ["originY"] = -177.41,
       },
       [12] = {
         ["x"] = 395.32476,
@@ -1819,8 +1543,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 53,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 396.55,
-        ["originY"] = -132.865,
       },
       [13] = {
         ["x"] = 403.05276,
@@ -1828,8 +1550,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 53,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 401.828,
-        ["originY"] = -132.688,
       },
     },
   },
@@ -1855,8 +1575,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 32,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 624.172,
-        ["originY"] = -194.944,
       },
       [2] = {
         ["x"] = 627.6596,
@@ -1864,8 +1582,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 32,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 625.015,
-        ["originY"] = -192.4,
       },
       [3] = {
         ["x"] = 621.9476,
@@ -1873,8 +1589,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 32,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 621.98,
-        ["originY"] = -191.3,
       },
       [4] = {
         ["x"] = 616.2356,
@@ -1882,8 +1596,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 32,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 620.245,
-        ["originY"] = -192.92,
       },
       [5] = {
         ["x"] = 616.2356,
@@ -1891,8 +1603,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 32,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 619.765,
-        ["originY"] = -190.424,
       },
       [6] = {
         ["x"] = 621.9476,
@@ -1900,8 +1610,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 32,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 620.509,
-        ["originY"] = -189.12,
       },
       [7] = {
         ["x"] = 605.880984,
@@ -1909,8 +1617,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 37,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 605.371,
-        ["originY"] = -149.934,
       },
       [8] = {
         ["x"] = 600.168984,
@@ -1918,8 +1624,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 37,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 606.094,
-        ["originY"] = -144.649,
       },
       [9] = {
         ["x"] = 611.592984,
@@ -1927,8 +1631,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 37,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 606.829,
-        ["originY"] = -143.879,
       },
       [10] = {
         ["x"] = 600.168984,
@@ -1936,8 +1638,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 37,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 603.121,
-        ["originY"] = -145.733,
       },
       [11] = {
         ["x"] = 611.592984,
@@ -1945,8 +1645,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 37,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 606.973,
-        ["originY"] = -140.501,
       },
       [12] = {
         ["x"] = 605.880984,
@@ -1954,8 +1652,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 37,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 606.9,
-        ["originY"] = -140.426,
       },
       [13] = {
         ["x"] = 539.654638,
@@ -1963,8 +1659,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 46,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 540.019,
-        ["originY"] = -108.877,
       },
       [14] = {
         ["x"] = 543.150815,
@@ -1972,8 +1666,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 47,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 546.325,
-        ["originY"] = -104.121,
       },
       [15] = {
         ["x"] = 540.294815,
@@ -1981,8 +1673,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 47,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 546.094,
-        ["originY"] = -101.528,
       },
       [16] = {
         ["x"] = 551.718815,
@@ -1990,8 +1680,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 47,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 546.53,
-        ["originY"] = -101.209,
       },
       [17] = {
         ["x"] = 548.862815,
@@ -1999,8 +1687,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 47,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 546.325,
-        ["originY"] = -104.121,
       },
       [18] = {
         ["x"] = 546.006815,
@@ -2008,8 +1694,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 47,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 545.456,
-        ["originY"] = -100.45,
       },
       [19] = {
         ["x"] = 473.418997,
@@ -2017,8 +1701,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 50,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 473.711,
-        ["originY"] = -151.059,
       },
       [20] = {
         ["x"] = 480.257134,
@@ -2026,8 +1708,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 50,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 476.387,
-        ["originY"] = -148.358,
       },
       [21] = {
         ["x"] = 466.580861,
@@ -2035,8 +1715,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 50,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 470.948,
-        ["originY"] = -141.087,
       },
     },
   },
@@ -2066,8 +1744,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 47,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 543.239,
-        ["originY"] = -96.063,
       },
       [2] = {
         ["x"] = 601.917337,
@@ -2075,8 +1751,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 34,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 601.917,
-        ["originY"] = -176.165,
       },
       [3] = {
         ["x"] = 611.341187,
@@ -2084,8 +1758,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 35,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 611.341,
-        ["originY"] = -161.548,
       },
       [4] = {
         ["x"] = 579.044748,
@@ -2093,8 +1765,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 39,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 579.045,
-        ["originY"] = -132.785,
       },
       [5] = {
         ["x"] = 543.698547,
@@ -2102,8 +1772,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 40,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 543.038,
-        ["originY"] = -158.345,
       },
       [6] = {
         ["x"] = 572.323419,
@@ -2111,8 +1779,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 43,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 572.323,
-        ["originY"] = -96.415,
       },
       [7] = {
         ["x"] = 483.80366,
@@ -2120,8 +1786,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 45,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 483.052,
-        ["originY"] = -169.745,
       },
       [8] = {
         ["x"] = 406.071014,
@@ -2129,8 +1793,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 52,
         ["sublevel"] = 1,
         ["scale"] = 1.15,
-        ["originX"] = 408.463,
-        ["originY"] = -182.204,
       },
     },
   },
@@ -2158,8 +1820,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 45,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 478.503,
-        ["originY"] = -167.689,
       },
       [2] = {
         ["x"] = 603.276707,
@@ -2185,9 +1845,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -164.455846,
           },
         },
-        ["originX"] = 603.277,
-        ["originY"] = -165.903,
-        ["patrolKind"] = "segment",
       },
       [3] = {
         ["x"] = 543.99257,
@@ -2221,9 +1878,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -143.981161,
           },
         },
-        ["originX"] = 543.993,
-        ["originY"] = -143.861,
-        ["patrolKind"] = "segment",
       },
       [4] = {
         ["x"] = 473.418997,
@@ -2231,8 +1885,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 50,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 472.629,
-        ["originY"] = -145.854,
       },
     },
   },
@@ -2268,8 +1920,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["y"] = -164.258681,
         ["g"] = 51,
         ["sublevel"] = 1,
-        ["originX"] = 443.344,
-        ["originY"] = -164.259,
       },
     },
   },
@@ -2380,9 +2030,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -147.894544,
           },
         },
-        ["originX"] = 376.736,
-        ["originY"] = -147.839,
-        ["patrolKind"] = "segment",
       },
       [2] = {
         ["x"] = 369.474719,
@@ -2480,9 +2127,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -156.620462,
           },
         },
-        ["originX"] = 369.475,
-        ["originY"] = -156.35,
-        ["patrolKind"] = "segment",
       },
       [3] = {
         ["x"] = 337.564499,
@@ -2524,9 +2168,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -148.662928,
           },
         },
-        ["originX"] = 337.564,
-        ["originY"] = -147.337,
-        ["patrolKind"] = "loop",
       },
       [4] = {
         ["x"] = 323.92417,
@@ -2568,9 +2209,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -136.810763,
           },
         },
-        ["originX"] = 323.924,
-        ["originY"] = -134.796,
-        ["patrolKind"] = "loop",
       },
       [5] = {
         ["x"] = 240.974985,
@@ -2578,8 +2216,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 61,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 240.843,
-        ["originY"] = -125.782,
       },
       [6] = {
         ["x"] = 233.263894,
@@ -2587,8 +2223,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 61,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 237.979,
-        ["originY"] = -131.291,
       },
       [7] = {
         ["x"] = 248.686075,
@@ -2596,8 +2230,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 61,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 244.172,
-        ["originY"] = -131.026,
       },
       [8] = {
         ["x"] = 209.27558,
@@ -2605,8 +2237,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 63,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 212.263,
-        ["originY"] = -128.726,
       },
       [9] = {
         ["x"] = 217.00358,
@@ -2614,8 +2244,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 63,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 212.602,
-        ["originY"] = -136.608,
       },
       [10] = {
         ["x"] = 153.106776,
@@ -2623,8 +2251,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 65,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 151.922,
-        ["originY"] = -150.576,
       },
       [11] = {
         ["x"] = 145.378776,
@@ -2632,8 +2258,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 65,
         ["sublevel"] = 1,
         ["scale"] = 0.85,
-        ["originX"] = 146.889,
-        ["originY"] = -155.285,
       },
     },
   },
@@ -2661,8 +2285,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 58,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 297.838,
-        ["originY"] = -132.625,
       },
     },
   },
@@ -2690,8 +2312,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 62,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 262.771,
-        ["originY"] = -99.848,
       },
       [2] = {
         ["x"] = 240.974985,
@@ -2709,8 +2329,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -117.186571,
           },
         },
-        ["originX"] = 240.906,
-        ["originY"] = -129.402,
       },
       [3] = {
         ["x"] = 100.010812,
@@ -2718,8 +2336,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 66,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 100.011,
-        ["originY"] = -139.253,
       },
       [4] = {
         ["x"] = 252.415334,
@@ -2727,8 +2343,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 59,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 252.415,
-        ["originY"] = -169.257,
       },
       [5] = {
         ["x"] = 227.173731,
@@ -2736,8 +2350,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 60,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 227.174,
-        ["originY"] = -168.172,
       },
     },
   },
@@ -2767,8 +2379,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 67,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 98.1,
-        ["originY"] = -126.688,
       },
       [2] = {
         ["x"] = 213.13958,
@@ -2776,8 +2386,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 63,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 214.554,
-        ["originY"] = -132.558,
       },
       [3] = {
         ["x"] = 149.242776,
@@ -2883,8 +2491,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
             ["y"] = -124.091887,
           },
         },
-        ["originX"] = 148.917,
-        ["originY"] = -152.558,
       },
       [4] = {
         ["x"] = 223.825484,
@@ -2892,8 +2498,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["g"] = 64,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["originX"] = 223.825,
-        ["originY"] = -100.464,
       },
     },
   },
@@ -2937,8 +2541,6 @@ MDT.dungeonEnemies[dungeonIndex] = {
         ["y"] = -132.32464,
         ["g"] = 68,
         ["sublevel"] = 1,
-        ["originX"] = 83.178,
-        ["originY"] = -132.325,
       },
     },
   },
