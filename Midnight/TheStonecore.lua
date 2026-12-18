@@ -706,9 +706,9 @@ MDT.dungeonEnemies[dungeonIndex] = {
     },
   },
   [10] = {
-    ["name"] = "Millhouse Manastorm",
+    ["name"] = "Millhouse Manastorm (Frost)",
     ["id"] = 43391,
-    ["count"] = 40,
+    ["count"] = 0,
     ["health"] = 9584994,
     ["scale"] = 1,
     ["displayId"] = 37234,
@@ -720,15 +720,37 @@ MDT.dungeonEnemies[dungeonIndex] = {
       [1325286] = {
         ["interruptible"] = true,
       },
-      [1325304] = {
-      },
-      [1326020] = {
-        ["interruptible"] = true,
-      },
       [1326028] = {
       },
       [1326032] = {
       },
+      [1326040] = {
+      },
+      [1326049] = {
+      },
+    },
+    ["clones"] = {
+      [1] = {
+        ["x"] = 485.561695,
+        ["y"] = -464.082573,
+        ["g"] = 6,
+        ["sublevel"] = 1,
+        ["scale"] = 1.5,
+      },
+    },
+  },
+  [11] = {
+    ["name"] = "Millhouse Manastorm (Fire)",
+    ["id"] = 43391,
+    ["count"] = 0,
+    ["health"] = 9584994,
+    ["scale"] = 1,
+    ["displayId"] = 37234,
+    ["creatureType"] = "Humanoid",
+    ["level"] = 91,
+    ["characteristics"] = {
+    },
+    ["spells"] = {
       [1326035] = {
         ["interruptible"] = true,
       },
@@ -738,7 +760,33 @@ MDT.dungeonEnemies[dungeonIndex] = {
       },
       [1326040] = {
       },
-      [1326049] = {
+    },
+    ["clones"] = {
+      [1] = {
+        ["x"] = 525.486908,
+        ["y"] = -410.648142,
+        ["g"] = 13,
+        ["sublevel"] = 1,
+        ["scale"] = 1.5,
+      },
+    },
+  },
+  [12] = {
+    ["name"] = "Millhouse Manastorm (Arcane)",
+    ["id"] = 43391,
+    ["count"] = 40,
+    ["health"] = 9584994,
+    ["scale"] = 1,
+    ["displayId"] = 37234,
+    ["creatureType"] = "Humanoid",
+    ["level"] = 91,
+    ["characteristics"] = {
+    },
+    ["spells"] = {
+      [1325304] = {
+      },
+      [1326020] = {
+        ["interruptible"] = true,
       },
       [1326058] = {
       },
@@ -749,72 +797,15 @@ MDT.dungeonEnemies[dungeonIndex] = {
     },
     ["clones"] = {
       [1] = {
-        ["x"] = 485.561695,
-        ["y"] = -464.082573,
-        ["g"] = 6,
-        ["sublevel"] = 1,
-        ["scale"] = 1.5,
-        ["count"] = 0,
-        ["name"] = "NPC_4339101",
-        ["spells"] = {
-          [1325286] = {
-            ["interruptible"] = true,
-          },
-          [1326028] = {
-          },
-          [1326032] = {
-          },
-          [1326040] = {
-          },
-          [1326049] = {
-          },
-        },
-      },
-      [2] = {
-        ["x"] = 525.486908,
-        ["y"] = -410.648142,
-        ["g"] = 13,
-        ["sublevel"] = 1,
-        ["scale"] = 1.5,
-        ["count"] = 0,
-        ["name"] = "NPC_4339102",
-        ["spells"] = {
-          [1326035] = {
-            ["interruptible"] = true,
-          },
-          [1326037] = {
-          },
-          [1326038] = {
-          },
-          [1326040] = {
-          },
-        },
-      },
-      [3] = {
         ["x"] = 534.796629,
         ["y"] = -327.207774,
         ["g"] = 24,
         ["sublevel"] = 1,
         ["scale"] = 1.5,
-        ["count"] = 40,
-        ["name"] = "NPC_4339103",
-        ["spells"] = {
-          [1325304] = {
-          },
-          [1326020] = {
-            ["interruptible"] = true,
-          },
-          [1326058] = {
-          },
-          [1326606] = {
-          },
-          [1326637] = {
-          },
-        },
       },
     },
   },
-  [11] = {
+  [13] = {
     ["name"] = "Raging Berserker",
     ["id"] = 43430,
     ["count"] = 5,
@@ -1023,7 +1014,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
       },
     },
   },
-  [12] = {
+  [14] = {
     ["name"] = "Zealous Terrabreaker",
     ["id"] = 43537,
     ["count"] = 25,
@@ -1065,7 +1056,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
       },
     },
   },
-  [13] = {
+  [15] = {
     ["name"] = "Unbound Earth Rager",
     ["id"] = 43662,
     ["count"] = 5,
@@ -1181,7 +1172,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
       },
     },
   },
-  [14] = {
+  [16] = {
     ["name"] = "Sadistic Mindbender",
     ["id"] = 276004,
     ["count"] = 7,
@@ -1238,7 +1229,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
       },
     },
   },
-  [15] = {
+  [17] = {
     ["name"] = "Crystalized Earth",
     ["id"] = 278100,
     ["count"] = 6,
@@ -1322,7 +1313,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
       },
     },
   },
-  [16] = {
+  [18] = {
     ["name"] = "Living Shadowflame",
     ["id"] = 278162,
     ["count"] = 0,
@@ -1431,7 +1422,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
       },
     },
   },
-  [17] = {
+  [19] = {
     ["name"] = "Avatar of Shadowflame",
     ["id"] = 278183,
     ["count"] = 25,
@@ -1486,7 +1477,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
       },
     },
   },
-  [18] = {
+  [20] = {
     ["name"] = "Altar of Shadowflame",
     ["id"] = 278215,
     ["count"] = 0,
@@ -1511,7 +1502,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
       },
     },
   },
-  [19] = {
+  [21] = {
     ["name"] = "Scorching Flamerender",
     ["id"] = 278316,
     ["count"] = 15,
@@ -1583,7 +1574,7 @@ MDT.dungeonEnemies[dungeonIndex] = {
       },
     },
   },
-  [20] = {
+  [22] = {
     ["name"] = "Corrupted Earthshaper",
     ["id"] = 279702,
     ["count"] = 5,
