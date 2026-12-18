@@ -525,10 +525,10 @@ return function(ctx)
     blip = visibleBlips()[1]
   end)
 
-  step("efficiency colors rate a score against the dungeon's typical enemy: half red, typical yellow, double green", function()
+  step("efficiency scores the dungeon's typical enemy 5 and colors it yellow, half red and double green", function()
     local scores = {}
     local total = MDT.dungeonTotalCount[db.currentDungeonIdx].normal
-    local function score(count, health) return 2.5 * (count / total) * 13000 / (health / 20000) end
+    local function score(count, health) return count / total / health end
     for _, enemy in pairs(MDT.dungeonEnemies[db.currentDungeonIdx]) do
       if not enemy.isBoss and (enemy.count or 0) > 0 and (enemy.health or 0) > 0 then scores[#scores + 1] = score(enemy.count, enemy.health) end
     end
@@ -538,6 +538,8 @@ return function(ctx)
     local typical = (scores[math.floor(middle)] + scores[math.ceil(middle)]) / 2
     -- The health that gives 10 forces a score of typical * factor.
     local function colorAt(factor) return select(2, MDT:GetEfficiencyScore(10, score(10, 1) / (typical * factor))) end
+    local function scoreAt(factor) return tonumber((MDT:GetEfficiencyScore(10, score(10, 1) / (typical * factor)))) end
+    expect(scoreAt(1) == 5 and scoreAt(2) == 10 and scoreAt(0.5) == 2.5, ("the typical, double and half scores are %s, %s, %s not 5, 10, 2.5"):format(scoreAt(1), scoreAt(2), scoreAt(0.5)))
     ---Whether a hex color is within rounding of red, green, blue in 0-255.
     local function near(hex, r, g, b)
       local cr, cg, cb = tonumber(hex:sub(1, 2), 16), tonumber(hex:sub(3, 4), 16), tonumber(hex:sub(5, 6), 16)
