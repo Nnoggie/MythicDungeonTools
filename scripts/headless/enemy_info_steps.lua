@@ -528,7 +528,7 @@ return function(ctx)
   step("efficiency colors rate a score against the dungeon's typical enemy: half red, typical yellow, double green", function()
     local scores = {}
     local total = MDT.dungeonTotalCount[db.currentDungeonIdx].normal
-    local function score(count, health) return 2.5 * (count / total) * 13000 / (health / 20000) end
+    local function score(count, health) return 2.5 * (count / total) * 52000 / (health / 20000) end
     for _, enemy in pairs(MDT.dungeonEnemies[db.currentDungeonIdx]) do
       if not enemy.isBoss and (enemy.count or 0) > 0 and (enemy.health or 0) > 0 then scores[#scores + 1] = score(enemy.count, enemy.health) end
     end

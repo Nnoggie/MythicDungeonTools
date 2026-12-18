@@ -523,7 +523,7 @@ end
 ---@return number
 local function efficiency(count, health)
   local totalCount = MDT.dungeonTotalCount[db.currentDungeonIdx].normal
-  return 2.5 * (count / totalCount) * 13000 / (health / 20000)
+  return 2.5 * (count / totalCount) * 52000 / (health / 20000)
 end
 
 ---The current dungeon's typical efficiency: the median over its enemy types, leaving out bosses and enemies that give
