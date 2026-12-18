@@ -239,11 +239,12 @@ local function presetCount()
   return count
 end
 
-step("a dungeon without a map yet shows an empty map, and the next dungeon's map shows again", function()
+step("Thraegar's Stand opens with its temporary map, then switches to Uldaman", function()
   MDT:UpdateToDungeon(170) -- Thraegar's Stand
   W.settle(asyncIdle, 30)
   expect(db.currentDungeonIdx == 170, "Thraegar's Stand did not open")
-  expect(not main.largeMapPanelTile11:IsShown(), "map tiles shown for a dungeon without a map")
+  local firstTile = "Interface\\AddOns\\"..MDT.AddonName.."\\Midnight\\Textures\\ThraegarsStand\\1_1.png"
+  expect(main.largeMapPanelTile11:IsShown() and main.largeMapPanelTile11:GetTexture() == firstTile, "Thraegar's Stand tile missing")
   MDT:UpdateToDungeon(51) -- Uldaman: Legacy of Tyr
   W.settle(asyncIdle, 30)
   expect(main.largeMapPanelTile11:IsShown(), "map tiles stayed hidden")
