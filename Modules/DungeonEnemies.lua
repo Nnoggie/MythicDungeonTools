@@ -522,8 +522,7 @@ end
 ---@param health number
 ---@return number
 local function efficiency(count, health)
-  local totalCount = MDT.dungeonTotalCount[db.currentDungeonIdx].normal
-  return 2.5 * (count / totalCount) * 13000 / (health / 20000)
+  return count / MDT.dungeonTotalCount[db.currentDungeonIdx].normal / health
 end
 
 ---The current dungeon's typical efficiency: the median over its enemy types, leaving out bosses and enemies that give
@@ -542,25 +541,23 @@ local function typicalEfficiency()
   return (scores[floor(middle)] + scores[math.ceil(middle)]) / 2
 end
 
----An efficiency score rounded to one decimal, and its color as hex. The color rates the score against the dungeon's
----typical enemy on a ratio scale: half as efficient is red, as efficient yellow, twice as efficient green.
+---The score of the dungeon's typical enemy. Scores scale from it, so a number reads the same in every dungeon and
+---season whatever its enemies' health.
+local TYPICAL_SCORE = 5
+
+---An efficiency score rounded to one decimal, and its color as hex. The score is the efficiency against the dungeon's
+---typical enemy, which scores 5. The color rates it on a ratio scale: half as efficient is red, as efficient yellow,
+---twice as efficient green.
 ---@return string score
 ---@return string colorHex
 function MDT:GetEfficiencyScore(count, health)
-  local score = efficiency(count, health)
   local typical = typicalEfficiency()
-  local value
-  if not typical then
-    value = score / 10
-  elseif score <= 0 then
-    value = 0
-  else
-    value = 0.5 + 0.5 * math.log(score / typical) / math.log(2)
-  end
+  local ratio = typical and efficiency(count, health) / typical or 0
+  local value = ratio > 0 and 0.5 + 0.5 * math.log(ratio) / math.log(2) or 0
   value = max(0, min(1, value))
   --https://stackoverflow.com/a/7947812/17380548
   local colorHex = MDT:RGBToHex(min(1, 2 * (1 - value)), min(1, 2 * value), 0)
-  return MDT:Round(score, 1), colorHex
+  return MDT:Round(TYPICAL_SCORE * ratio, 1), colorHex
 end
 
 function MDT:GetEfficiencyScoreString(count, health)
