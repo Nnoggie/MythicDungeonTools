@@ -25,7 +25,16 @@ MDT.scaleMultiplier[dungeonIndex] = 0.8
 
 MDT.dungeonTotalCount[dungeonIndex] = { normal = 717 }
 
-MDT.mapPOIs[dungeonIndex] = {};
+MDT.mapPOIs[dungeonIndex] = {
+  [1] = {
+    [1] = {
+      ["type"] = "dungeonEntrance",
+      ["x"] = 657.5,
+      ["y"] = -516.2,
+      ["sizeMult"] = 1,
+    },
+  },
+};
 
 MDT.dungeonEnemies[dungeonIndex] = {
   [1] = {
