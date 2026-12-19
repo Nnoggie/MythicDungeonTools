@@ -5,6 +5,28 @@ local _, MDT = ...
 do
   local dungeonCountCache = {}
 
+  ---The forces of an NPC in one dungeon, or nil if it has no enemy with that id. Several enemies can share an id
+  ---(Millhouse Manastorm fights three times in The Stonecore and only his last fight gives forces), so this is the
+  ---highest of their counts.
+  ---@param dungeonIdx number
+  ---@param npcId number
+  ---@return { count: number?, maxCountNormal: number }?
+  local function forcesIn(dungeonIdx, npcId)
+    local cache = dungeonCountCache[dungeonIdx]
+    if cache and cache[npcId] then return cache[npcId] end
+    local found
+    for _, e in pairs(MDT.dungeonEnemies[dungeonIdx] or {}) do
+      if e.id == npcId and (not found or (e.count or 0) > (found.count or 0)) then
+        found = { count = e.count, maxCountNormal = MDT.dungeonTotalCount[dungeonIdx].normal }
+      end
+    end
+    if found then
+      dungeonCountCache[dungeonIdx] = cache or {}
+      dungeonCountCache[dungeonIdx][npcId] = found
+    end
+    return found
+  end
+
   --- Usage: local count, maxCountNormal = MythicDungeonToolsAPI:GetEnemyForces(npcId)
   --- Prefers to find the npc in the current dungeon of the player
   --- @param npcId number | any
@@ -14,47 +36,13 @@ do
     npcId = tonumber(npcId)
     if not npcId then return end
     local dungeonIdx = self:GetDungeonIdxForCurrentLocation()
-
-    if dungeonIdx and dungeonCountCache[dungeonIdx] and dungeonCountCache[dungeonIdx][npcId] then
-      local cached = dungeonCountCache[dungeonIdx][npcId]
-      return cached.count, cached.maxCountNormal
-    end
-
-    if dungeonIdx then
-      local data = self.dungeonEnemies[dungeonIdx]
-      for _, e in pairs(data) do
-        if e.id == npcId then
-          dungeonCountCache[dungeonIdx] = dungeonCountCache[dungeonIdx] or {}
-          dungeonCountCache[dungeonIdx][npcId] = {
-            count = e.count,
-            maxCountNormal = self.dungeonTotalCount[dungeonIdx].normal,
-          }
-          local cached = dungeonCountCache[dungeonIdx][npcId]
-          return cached.count, cached.maxCountNormal
-        end
+    local found = dungeonIdx and forcesIn(dungeonIdx, npcId)
+    if not found then
+      for i in pairs(MDT.dungeonList) do
+        found = forcesIn(i, npcId)
+        if found then break end
       end
     end
-
-    for i, _ in pairs(MDT.dungeonList) do
-      if dungeonCountCache[i] and dungeonCountCache[i][npcId] then
-        local cached = dungeonCountCache[i][npcId]
-        return cached.count, cached.maxCountNormal
-      end
-
-      local data = self.dungeonEnemies[i]
-      if data then
-        for _, e in pairs(data) do
-          if e.id == npcId then
-            dungeonCountCache[i] = dungeonCountCache[i] or {}
-            dungeonCountCache[i][npcId] = {
-              count = e.count,
-              maxCountNormal = self.dungeonTotalCount[i].normal,
-            }
-            local cached = dungeonCountCache[i][npcId]
-            return cached.count, cached.maxCountNormal
-          end
-        end
-      end
-    end
+    if found then return found.count, found.maxCountNormal end
   end
 end
