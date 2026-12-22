@@ -56,7 +56,8 @@ local function loadEnemies(source, path)
       enemies[enemy.name] = "NPC "..tostring(enemy.id).." in "..path
     end
   end
-  assert(next(enemies), path..": no dungeon enemies found")
+  -- A dungeon set up for a new season has no enemies yet, but it must still define its enemy table.
+  assert(next(addon.dungeonEnemies), path..": no dungeon enemy table found")
   return enemies
 end
 
@@ -150,6 +151,7 @@ local function main()
       enemies[key] = enemies[key] and (enemies[key].."; "..source) or source
     end
   end
+  assert(next(enemies), "no dungeon enemies found")
   local messages = {}
   local failures = check(catalogs, enemies, function(message)
     messages[#messages + 1] = message

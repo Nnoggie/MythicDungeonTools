@@ -1,4 +1,10 @@
 <Ui xmlns="http://www.blizzard.com/wow/ui/">
+    <Script file='ThraegarsStand.lua'/>
+    <Script file='TheUnderrot.lua'/>
+    <Script file='IronDocks.lua'/>
+    <Script file='SanguineDepths.lua'/>
+    <Script file='TheStonecore.lua'/>
+    <Script file='UldamanLegacyOfTyr.lua'/>
     <Script file='MurderRow.lua'/>
     <Script file='DenOfNalorakk.lua'/>
     <Script file='TheBlindingVale.lua'/>
