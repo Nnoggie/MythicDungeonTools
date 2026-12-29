@@ -23,5 +23,6 @@
 
 libs\load_core_libs.xml
 BuildCheck.lua
+Core\Locales.lua
 Core\Bootstrap.lua
 Core\CombatLogging.lua
