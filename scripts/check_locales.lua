@@ -85,6 +85,31 @@ local function check(catalogs, enemies, report)
   return failures
 end
 
+local function loadCoreStrings(buildCheck, coreLocales, locale)
+  local environment = { setmetatable = setmetatable, pairs = pairs, GetLocale = function() return locale end }
+  environment._G = environment
+  local addon = {}
+  run(buildCheck, "BuildCheck.lua", environment, addon)
+  run(coreLocales, "Core/Locales.lua", environment, addon)
+  return addon.L
+end
+
+-- The core addon cannot read Locales/, which load with the UI addon, so it carries copies of the strings it shows.
+local function checkCore(catalogs, buildCheck, coreLocales, report)
+  local failures = 0
+  for _, locale in ipairs(locales) do
+    local strings = loadCoreStrings(buildCheck, coreLocales, locale)
+    for _, key in ipairs(sortedKeys(strings)) do
+      if strings[key] ~= rawget(catalogs[locale], key) then
+        failures = failures + 1
+        report(string.format("%s: %q differs from Locales/%s.lua for %s",
+          locale == "enUS" and "BuildCheck.lua" or "Core/Locales.lua", key, locale, locale))
+      end
+    end
+  end
+  return failures
+end
+
 local function selfTest()
   local paths = scriptPaths([[<!-- <Script file="ignored.lua"/> -->
     <Script file='one.lua'/><Script file="Locales\enUS.lua"/>]], "")
@@ -119,6 +144,12 @@ Zeilen]=]
   assert(check(catalogs, enemies, report) == 1)
   catalogs.deDE.UI = "UI"
   assert(check(catalogs, enemies, report) == 0)
+  local buildCheck = [[local _, m = ...; m.L = { UI = "UI" }]]
+  local coreLocales = [[local _, m = ...; if GetLocale() == "deDE" then m.L.UI = "Oberfläche" end]]
+  assert(checkCore(catalogs, buildCheck, coreLocales, report) == 1)
+  assert(messages[#messages]:find("Locales/deDE.lua", 1, true))
+  catalogs.deDE.UI = "Oberfläche"
+  assert(checkCore(catalogs, buildCheck, coreLocales, report) == 0)
   print("Localization regression checks passed.")
 end
 
@@ -151,14 +182,16 @@ local function main()
     end
   end
   local messages = {}
-  local failures = check(catalogs, enemies, function(message)
+  local function report(message)
     messages[#messages + 1] = message
     if os.getenv("GITHUB_ACTIONS") == "true" then
       print("::error::"..message:gsub("%%", "%%25"):gsub("\r", "%%0D"):gsub("\n", "%%0A"))
     else
       print(message)
     end
-  end)
+  end
+  local failures = check(catalogs, enemies, report)
+      + checkCore(catalogs, read("BuildCheck.lua"), read("Core/Locales.lua"), report)
   local result = string.format("Localization coverage: %d enemy names, %d enUS keys, %d locales; %d incomplete keys.",
     #sortedKeys(enemies), #sortedKeys(catalogs.enUS), #locales, failures)
   print(result)
